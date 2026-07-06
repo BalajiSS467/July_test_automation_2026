@@ -1,0 +1,33 @@
+07/06/2026 07:42:12 AM : INFO : ****** test_category_options started ***** 
+07/06/2026 07:42:12 AM : INFO : ****** call get_category_options method ***** 
+07/06/2026 07:42:19 AM : INFO : ****** test_type_list started ***** 
+07/06/2026 07:42:19 AM : INFO : ****** call get_type_list method ***** 
+07/06/2026 07:42:25 AM : INFO : ****** test_genre_list started ***** 
+07/06/2026 07:42:25 AM : INFO : ****** call get_genre_list method ***** 
+07/06/2026 07:42:35 AM : INFO : ****** test_discoverOptions_filter started ***** 
+07/06/2026 07:42:35 AM : INFO : ****** call select_type method ***** 
+07/06/2026 07:42:35 AM : INFO : ****** call select_genre method ***** 
+07/06/2026 07:42:37 AM : INFO : ****** call select_start_year method ***** 
+07/06/2026 07:42:38 AM : INFO : ****** call select_end_year method ***** 
+07/06/2026 07:42:38 AM : INFO : ****** call click_rating_star method ***** 
+07/06/2026 07:50:05 AM : INFO : ****** test_category_options started ***** 
+07/06/2026 07:50:05 AM : INFO : ****** call get_category_options method ***** 
+07/06/2026 07:50:12 AM : INFO : ****** test_type_list started ***** 
+07/06/2026 07:50:12 AM : INFO : ****** call get_type_list method ***** 
+07/06/2026 07:50:19 AM : INFO : ****** test_genre_list started ***** 
+07/06/2026 07:50:19 AM : INFO : ****** call get_genre_list method ***** 
+07/06/2026 07:50:31 AM : INFO : ****** test_discoverOptions_filter started ***** 
+07/06/2026 07:50:31 AM : INFO : ****** call select_type method ***** 
+07/06/2026 07:50:31 AM : INFO : ****** call select_genre method ***** 
+07/06/2026 07:50:35 AM : INFO : ****** call select_start_year method ***** 
+07/06/2026 07:50:35 AM : INFO : ****** call select_end_year method ***** 
+07/06/2026 07:50:35 AM : INFO : ****** call click_rating_star method ***** 
+07/06/2026 08:18:56 AM : INFO : ***** test_category_options Started *****
+07/06/2026 08:18:59 AM : ERROR : Verification Failed
+07/06/2026 08:19:19 AM : INFO : ***** test_type_list Started *****
+07/06/2026 08:19:24 AM : INFO : Verification Passed
+07/06/2026 08:19:50 AM : INFO : ***** test_genre_list Started *****
+07/06/2026 08:20:07 AM : INFO : Verification Passed
+07/06/2026 08:20:07 AM : INFO : Verification Passed
+07/06/2026 08:20:34 AM : INFO : ***** test_discoverOptions_filter Started *****
+07/06/2026 08:20:54 AM : INFO : Verification Passed
